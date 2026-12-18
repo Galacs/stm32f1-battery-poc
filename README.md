@@ -1,5 +1,7 @@
 # STM32F1 Battery POC
 
+*2025-12-06 - 2025-12-23*
+
 STM32F1 based pcb to test 3s Li-ion cells protection with 3 phases brushless and steppers driver interfaces.
 
 ## IC List
